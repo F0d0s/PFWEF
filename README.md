@@ -65,8 +65,8 @@ See the LICENSE file for full terms.
 
 Created by:
 
-[František Šimek]  
-[Petr Saksun]
+[František Šimek](https://github.com/F0d0s)
+[Petr Saksun](https://github.com/Silhavi)
 
 If you use this project, please provide attribution to this repository.
 
