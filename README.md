@@ -31,7 +31,7 @@ This project is experimental.
 
 It is NOT a certified medical device and has not been tested or approved for medical use.
 
-Please read the DISCLAIMER file before using, manufacturing, or modifying this design.
+Please read the [DISCLAIMER](https://github.com/F0d0s/PFWEF/blob/main/DISCLAIMER.md) file before using, manufacturing, or modifying this design.
 
 ---
 ## 📐 Design Files Overview
