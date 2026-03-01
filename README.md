@@ -44,6 +44,7 @@ This repository provides the design in multiple formats to allow different level
 
 If you plan to adjust dimensions or adapt the design to individual users, we strongly recommend using the STEP or F3D files instead of scaling STL files.
 
+STEP AND F3D FILES ARE HERE -> https://smichovskastredni-my.sharepoint.com/:f:/g/personal/simek_fr_2022_skola_ssps_cz/IgBG838KfrZPQbgJiVwJzWdSAf3bRhjAIoA5DAW_Mci5yEU?e=SRWAUo (they were too big 😭)
 ---
 ## 📖 License
 
